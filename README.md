@@ -23,7 +23,7 @@ The goal is to compare portfolio growth and risk metrics, **not** to predict fut
 | 20/50 SMA | 174.78% | 0.69 | -28.47% | 72 |
 | 50/200 SMA | 262.78% | 0.73 | -32.05% | 13 |
 
-These figures are reproduced **from the saved performance-summary CSV** and have not been independently rerun in a clean environment as part of preparing this repository. Differences in period selection, dividend handling, adjusted prices, and cost assumptions can affect comparisons. See the notebooks for implementation details.
+The reported performance figures are based on the saved backtesting results. The 15-year notebook was also executed in Google Colab using the supplied historical dataset, reproducing the reported cumulative returns and Sharpe ratios. Results depend on the selected evaluation period, price adjustments, transaction costs, and execution assumptions.
 
 ![15-year portfolio growth](SPY_15_Year_Portfolio_Growth.png)
 
