@@ -1,0 +1,4 @@
+Strategy,Position Errors,Trade Errors,Max Return Error,Max Portfolio Error ($),Trades,Status
+Buy_Hold,0,0,0.0,0.0,1,PASS
+20_50,0,0,0.0,0.0,72,PASS
+50_200,0,0,0.0,0.0,13,PASS

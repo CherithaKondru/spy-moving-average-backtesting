@@ -1,0 +1,4 @@
+Strategy,Total Return (%),Annualized Return (%),Annualized Volatility (%),Sharpe Ratio,Maximum Drawdown (%),Number of Trades,Final Portfolio Value ($)
+Buy/Hold,522.13,13.74,16.15,0.88,-32.05,1,62213.29
+20/50,174.78,7.38,11.25,0.69,-28.47,72,27477.65
+50/200,262.78,9.5,13.66,0.73,-32.05,13,36277.69
